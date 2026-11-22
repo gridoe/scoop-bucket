@@ -1,17 +1,17 @@
 {
-    "version": "0.3.2",
+    "version": "0.3.3",
     "description": "Lightweight YouTube Music client",
     "homepage": "https://github.com/gridoe/refryt",
     "license": "GPL-3.0-or-later",
     "notes": "Refryt is an unofficial client, not affiliated with YouTube or Google. Update it with `scoop update refryt`; the app only says when a new version is out.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/gridoe/refryt/releases/download/v0.3.2/refryt-0.3.2-windows-x86_64.zip",
-            "hash": "fc5cf604ae7920d54076603deabf2dd5c5f4d78321a083de0315caf21cb6f561"
+            "url": "https://github.com/gridoe/refryt/releases/download/v0.3.3/refryt-0.3.3-windows-x86_64.zip",
+            "hash": "f40d64793181642367a5d3468a87c59665a449b9e5063507a615da6135e923ea"
         },
         "arm64": {
-            "url": "https://github.com/gridoe/refryt/releases/download/v0.3.2/refryt-0.3.2-windows-arm64.zip",
-            "hash": "ccb1cca6819b3a177fa56311c6452ae9bfffe4f980f6fc87ae4c25f42513b269"
+            "url": "https://github.com/gridoe/refryt/releases/download/v0.3.3/refryt-0.3.3-windows-arm64.zip",
+            "hash": "eae778e6934afab678c8fa87c8fea8460b3e19186c3b4fa6ddbdd8aa682944db"
         }
     },
     "extract_dir": "refryt",
